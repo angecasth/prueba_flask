@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú Principal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h1>Encargo Flask</h1>
+    <center><p>Selecciona un ejercicio:</p></center>
+    <div class="menu">
+        <a class="btn" href="{{ url_for('ejercicio1') }}">Ejercicio 1</a>
+        <a class="btn" href="{{ url_for('ejercicio2') }}">Ejercicio 2</a>
+    </div>
+</body>
+</html>
